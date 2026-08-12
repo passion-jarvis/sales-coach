@@ -1,0 +1,3 @@
+# Weekly sales-coach email, Fridays 14:00 (server local time).
+# crontab -e, then add (adjust the path):
+0 14 * * 5 cd /path/to/sales-coach && /usr/bin/python3 sales_coach.py >> run.log 2>&1

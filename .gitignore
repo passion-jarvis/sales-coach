@@ -1,0 +1,5 @@
+coach-config/*
+!coach-config/company.example.json
+__pycache__/
+*.log
+run.log

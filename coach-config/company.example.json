@@ -1,0 +1,15 @@
+{
+  "company_name": "Acme Coaching Co",
+  "closer_name": "Jordan",
+  "closer_email": "jordan@example.com",
+  "cc": ["founder@example.com"],
+  "timezone": "America/Los_Angeles",
+  "note_senders": ["gemini-notes@google.com", "no-reply@otter.ai"],
+  "exclude_title_patterns": [
+    "team meeting",
+    "standup",
+    "interview",
+    "1:1",
+    "internal"
+  ]
+}
